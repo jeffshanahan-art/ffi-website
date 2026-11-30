@@ -3858,7 +3858,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [
         "Captain"
@@ -3880,7 +3881,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [
         "Vice Captain",
@@ -3926,7 +3928,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": "Beverly",
@@ -3945,7 +3948,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": "L Everly",
@@ -3963,7 +3967,8 @@
         "2021",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": "Mr. Cashmere",
@@ -3979,7 +3984,8 @@
         "2020",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": "Two Gloves",
@@ -3994,13 +4000,14 @@
         "2019",
         "2021",
         "2022",
-        "2023"
+        "2023",
+        "2026"
       ],
       "roles": [],
       "nickname": "Papa Bear",
       "homeClub": "Philadelphia Country Club",
       "headshot": "/headshots/bear-barton.jpeg",
-      "bio": "Berenstain Papa. Featured in what the 2019 program called the primal battle for animal kingdom supremacy — the Bear vs the Silverback — when paired against Roland Miller. A four-time FFI veteran whose steady play and quiet intensity anchored Team Philly's middle order. The 2022 program once asked: is Bear secretly rooting for Team DC, a leadership group clearly more fun to be around? Departed after the 7th Edition, prompting the wistful caption: 'Bear and Murph — we miss you.' He always said he'd be back, and for the 10th Edition in 2026, he is. As Team DC's welcome letter put it: \"Bear, you have been missed.\""
+      "bio": "Berenstain Papa. Featured in what the 2019 program called the primal battle for animal kingdom supremacy — the Bear vs the Silverback — when paired against Roland Miller. A five-time FFI veteran whose steady play and quiet intensity anchored Team Philly's middle order. The 2022 program once asked: is Bear secretly rooting for Team DC, a leadership group clearly more fun to be around? Departed after the 7th Edition, prompting the wistful caption: 'Bear and Murph — we miss you.' He always said he'd be back, and for the 10th Edition in 2026, he is. As Team DC's welcome letter put it: \"Bear, you have been missed.\""
     },
     {
       "name": "Murphy Barton",
@@ -4019,7 +4026,6 @@
       "team": "philly",
       "yearsPlayed": [
         "2022",
-        "2023",
         "2024",
         "2025"
       ],
@@ -4084,7 +4090,8 @@
       "name": "Wayne Lesage",
       "team": "philly",
       "yearsPlayed": [
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": null,
@@ -4104,7 +4111,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [
         "Captain"
@@ -4126,7 +4134,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [
         "Vice Captain"
@@ -4148,7 +4157,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [
         "Secretary",
@@ -4171,7 +4181,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": "Vincenzo",
@@ -4188,7 +4199,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": "Mr. Connolly",
@@ -4207,7 +4219,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": "Nighttime Keegan",
@@ -4226,13 +4239,14 @@
         "2021",
         "2022",
         "2023",
-        "2024"
+        "2024",
+        "2026"
       ],
       "roles": [],
       "nickname": "DT",
       "homeClub": "Philadelphia Country Club",
       "headshot": "/headshots/devin-tuohey.jpg",
-      "bio": "DC's native son who, despite being a member at Philadelphia Country Club, has remained loyal to Team DC through eight editions. Won the 5th Edition MVP after DC's narrow 15–13 victory at Applebrook — winning on enemy soil. Works at the Concordia Group. A perennial point earner known for his black high tops and AND1 shorts, which the 2021 program declared welcome in DC into perpetuity. Missed the 9th Edition for important business reasons — an absence felt by the entire DC roster. If DT needs back, ankle, or emotional support, an alpha male silverback gorilla may not necessarily be the right one to ask."
+      "bio": "DC's native son who, despite being a member at Philadelphia Country Club, has remained loyal to Team DC through nine editions. Won the 5th Edition MVP after DC's narrow 15–13 victory at Applebrook — winning on enemy soil. Works at the Concordia Group. A perennial point earner known for his black high tops and AND1 shorts, which the 2021 program declared welcome in DC into perpetuity. Missed the 9th Edition for important business reasons — an absence felt by the entire DC roster. If DT needs back, ankle, or emotional support, an alpha male silverback gorilla may not necessarily be the right one to ask."
     },
     {
       "name": "Roland Miller",
@@ -4244,7 +4258,8 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "roles": [],
       "nickname": "The Silverback",
